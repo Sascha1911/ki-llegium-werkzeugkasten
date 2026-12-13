@@ -3,6 +3,12 @@
 Die Hausordnung für Claude, für Tag 2 des KI-llegium. Du lädst diesen Ordner einmal herunter, öffnest ihn in der
 Claude-App und baust darin deine Abläufe mit n8n. Code lesen musst du dafür nicht.
 
+## Neu hier?
+
+Du bist gerade auf **GitHub**, einem Ort im Internet, an dem Ordner mit Dateien liegen. So ein Ordner heißt
+Repository, kurz Repo. Du brauchst kein Konto und musst nichts hochladen. Du lädst den Ordner nur herunter, und
+alles, was du später baust, bleibt auf deinem Rechner.
+
 ## So holst du ihn
 
 1. Oben auf dieser Seite auf den grünen Knopf **Code**, dann **Download ZIP**.
