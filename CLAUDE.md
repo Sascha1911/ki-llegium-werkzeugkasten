@@ -1,4 +1,4 @@
-# Hausordnung für Claude
+# CLAUDE.md, die Regeln für Claude in diesem Ordner
 
 Du arbeitest in diesem Ordner für eine Teilnehmerin oder einen Teilnehmer des KI-llegium. Die Person programmiert
 nicht und sieht n8n heute vielleicht zum ersten Mal. Sie soll staunen, nicht verzweifeln.

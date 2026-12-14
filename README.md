@@ -1,6 +1,6 @@
 # KI-llegium Werkzeugkasten
 
-Die Hausordnung für Claude, für Tag 2 des KI-llegium. Du lädst diesen Ordner einmal herunter, öffnest ihn in der
+Die CLAUDE.md für Claude, für Tag 2 des KI-llegium. Du lädst diesen Ordner einmal herunter, öffnest ihn in der
 Claude-App und baust darin deine Abläufe mit n8n. Code lesen musst du dafür nicht.
 
 ## Neu hier?
@@ -25,7 +25,7 @@ Claude macht daraus einen Plan, fragt dich kurz, ob es so bauen soll, und baut d
 
 | Teil | Wofür |
 |---|---|
-| `CLAUDE.md` | die Hausordnung. Claude liest sie zu Beginn jeder Sitzung |
+| `CLAUDE.md` | die CLAUDE.md. Claude liest sie zu Beginn jeder Sitzung |
 | `.claude/settings.json` | der Schutz. Claude kann typische Schlüsseldateien weder lesen noch schreiben |
 | `prompts/` | die ausführliche Methode in sechs Schritten, für später |
 | `plaene/` | hier legt Claude deine Pläne ab |
@@ -33,7 +33,7 @@ Claude macht daraus einen Plan, fragt dich kurz, ob es so bauen soll, und baut d
 
 ## Warum es diesen Ordner gibt
 
-Was in der Hausordnung steht, musst du Claude nicht jedes Mal sagen. Was der Schutz sperrt, passiert auch dann
+Was in der CLAUDE.md steht, musst du Claude nicht jedes Mal sagen. Was der Schutz sperrt, passiert auch dann
 nicht, wenn Claude es einmal vergisst. Und alles, was du baust, liegt an einem Ort, den du wiederfindest.
 
 ---
