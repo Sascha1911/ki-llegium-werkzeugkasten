@@ -32,7 +32,7 @@ Fass den finalen Plan in fünf Sätzen zusammen und warte auf mein Ja.
 
 ```
 Bau den Workflow jetzt in kleinen Schritten. Zuerst nur den Auslöser und den ersten Knoten, dann validieren und mir
-sagen, was du geprüft hast. Erst danach kommt der nächste Schritt. Alles, was etwas versendet, legst du als Entwurf an.
+sagen, was du geprüft hast. Erst danach kommt der nächste Schritt. Mails an mich selbst darf der Ablauf direkt schicken, was an andere geht, legst du als Entwurf an.
 ```
 
 ## 4. Testen

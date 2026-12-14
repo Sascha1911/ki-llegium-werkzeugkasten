@@ -14,12 +14,12 @@ alles, was du später baust, bleibt auf deinem Rechner.
 1. Oben auf dieser Seite auf den grünen Knopf **Code**, dann **Download ZIP**.
 2. Die ZIP-Datei entpacken. Den Ordner nach **Dokumente** schieben und in **KI-llegium** umbenennen.
 3. In der Claude-App auf **Code**, eine neue Sitzung starten und diesen Ordner wählen.
-4. Diesen Satz einfügen und abschicken.
+4. Sag Claude in ein oder zwei Sätzen, was du bauen willst. Zum Beispiel so.
 
-   > Lies die Hausordnung in diesem Ordner und erklär mir in fünf einfachen Sätzen, nach welchen Regeln du hier
-   > arbeitest und wo du meine Pläne ablegst.
+   > Bau mir ein Morning Briefing, das mir jeden Werktag um 7:30 Uhr das Wetter für meine Stadt und meine Termine
+   > von heute an meine Mailadresse schickt.
 
-Erklärt Claude dir die Regeln, ist alles richtig eingerichtet.
+Claude macht daraus einen Plan, fragt dich kurz, ob es so bauen soll, und baut dann in deinem n8n.
 
 ## Was drin ist
 
@@ -27,7 +27,7 @@ Erklärt Claude dir die Regeln, ist alles richtig eingerichtet.
 |---|---|
 | `CLAUDE.md` | die Hausordnung. Claude liest sie zu Beginn jeder Sitzung |
 | `.claude/settings.json` | der Schutz. Claude kann typische Schlüsseldateien weder lesen noch schreiben |
-| `prompts/` | die sechs Prompts, mit denen du jeden Ablauf baust |
+| `prompts/` | die ausführliche Methode in sechs Schritten, für später |
 | `plaene/` | hier legt Claude deine Pläne ab |
 | `sicherungen/` | hier landen Sicherungen deiner fertigen Abläufe |
 
